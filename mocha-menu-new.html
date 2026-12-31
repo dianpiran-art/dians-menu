@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173f35">
+<title>منوی کافه موکا</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--forest:#173f35;--forest2:#24594b;--cream:#f4efe5;--paper:#fffdf8;--ink:#282820;--muted:#817d70;--gold:#c7a66b;--line:#e9e0d1}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif}
+.hero{background:radial-gradient(circle at 20% 10%,#376d59 0,transparent 34%),linear-gradient(135deg,#102e28,#1b4a3e);color:#fff;padding:46px 20px 38px;text-align:center;border-radius:0 0 34px 34px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:220px;height:220px;border:1px solid #ffffff20;border-radius:50%;left:-90px;top:-110px}
+.eyebrow{font-size:11px;letter-spacing:5px;color:#dfc99d}.brand{font-size:42px;font-weight:800;margin:7px 0}.tagline{font-size:13px;color:#e5dfd0}
+.wrap{max-width:900px;margin:auto;padding:22px 15px 48px}.search{width:100%;border:1px solid #ddd2bf;background:var(--paper);border-radius:15px;padding:14px 16px;font:inherit;outline:none;margin-bottom:14px}.search:focus{border-color:var(--forest2);box-shadow:0 0 0 3px #24594b18}
+.nav{display:flex;gap:8px;overflow:auto;padding:3px 1px 17px;scrollbar-width:none}.nav button{flex:none;border:1px solid #d8cbb7;background:#fffaf1;color:var(--forest);padding:9px 14px;border-radius:30px;font:inherit;font-size:12px;cursor:pointer}.nav button.active{background:var(--forest);color:white;border-color:var(--forest)}
+.group{margin:0 0 18px}.group-head{display:flex;align-items:center;gap:10px;margin:0 2px 11px}.group-head h2{font-size:19px;color:var(--forest);margin:0}.group-head:after{content:"";height:1px;background:#d9cdb9;flex:1}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:17px;overflow:hidden;min-width:0;box-shadow:0 5px 16px #4b39200a}
+.visual{height:112px;display:grid;place-items:center;background:linear-gradient(135deg,#e7dfce,#f8f2e8);font-size:42px;position:relative}
+.visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#173f350b,transparent)}
+.card-body{padding:11px 12px 13px}.name{font-weight:700;font-size:14px;color:#26352d}.desc{font-size:11px;color:var(--muted);line-height:1.8;min-height:36px;margin:4px 0 8px}.bottom{display:flex;align-items:center;justify-content:space-between;gap:5px}.price{font-size:11px;color:var(--forest2);font-weight:700;background:#eaf0e9;padding:5px 8px;border-radius:20px}
+.empty{display:none;text-align:center;color:var(--muted);padding:30px}.foot{text-align:center;color:var(--muted);font-size:11px;margin-top:26px}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.visual{height:135px}.hero{padding:56px 20px 45px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="eyebrow">MOCHA CAFE</div><div class="brand">موکا</div><div class="tagline">یک مکث خوش‌طعم در روزمرگی</div></header>
+<main class="wrap">
+<input class="search" id="search" type="search" placeholder="جست‌وجوی نوشیدنی یا خوراکی..." aria-label="جست‌وجو در منو">
+<nav class="nav" id="nav">
+<button class="active" data-filter="all">همه</button><button data-filter="coffee">قهوه</button><button data-filter="milk">قهوه‌های شیری</button><button data-filter="hot">نوشیدنی گرم</button><button data-filter="shake">شیک</button><button data-filter="juice">آبمیوه طبیعی</button><button data-filter="dessert">دسر و خوراکی</button>
+</nav>
+<div id="menu">
+<section class="group" data-category="coffee"><div class="group-head"><h2>قهوه</h2></div><div class="grid">
+<article class="card" data-name="اسپرسو سینگل"><div class="visual">☕</div><div class="card-body"><div class="name">اسپرسو سینگل</div><div class="desc">یک شات اسپرسوی تازه و معطر.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="اسپرسو دبل"><div class="visual">☕</div><div class="card-body"><div class="name">اسپرسو دبل</div><div class="desc">دو شات اسپرسو با طعمی قوی‌تر.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="آمریکانو"><div class="visual">☕</div><div class="card-body"><div class="name">آمریکانو</div><div class="desc">اسپرسو همراه آب داغ.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="آیس آمریکانو"><div class="visual">🧊</div><div class="card-body"><div class="name">آیس آمریکانو</div><div class="desc">اسپرسو، آب خنک و یخ.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="آیس ماکیاتو"><div class="visual">🧋</div><div class="card-body"><div class="name">آیس ماکیاتو</div><div class="desc">اسپرسو و شیر سرد با یخ.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+</div></section>
+<section class="group" data-category="milk"><div class="group-head"><h2>قهوه‌های شیری</h2></div><div class="grid">
+<article class="card" data-name="لاته"><div class="visual">☕</div><div class="card-body"><div class="name">لاته</div><div class="desc">اسپرسو و شیر بخارداده‌شده.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="آیس لاته"><div class="visual">🧋</div><div class="card-body"><div class="name">آیس لاته</div><div class="desc">اسپرسو، شیر سرد و یخ.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="کافه موکا"><div class="visual">🍫</div><div class="card-body"><div class="name">کافه موکا</div><div class="desc">ترکیب اسپرسو، شیر و شکلات.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="آیس موکا"><div class="visual">🧋</div><div class="card-body"><div class="name">آیس موکا</div><div class="desc">موکای خنک با یخ.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="وایت موکا"><div class="visual">🥛</div><div class="card-body"><div class="name">وایت موکا</div><div class="desc">اسپرسو، شیر و شکلات سفید.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="آیس وایت موکا"><div class="visual">🧋</div><div class="card-body"><div class="name">آیس وایت موکا</div><div class="desc">وایت موکای خنک و خامه‌ای.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="کارامل ماکیاتو"><div class="visual">🍮</div><div class="card-body"><div class="name">کارامل ماکیاتو</div><div class="desc">شیر، اسپرسو و کارامل.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="آیس کارامل ماکیاتو"><div class="visual">🧋</div><div class="card-body"><div class="name">آیس کارامل ماکیاتو</div><div class="desc">کارامل ماکیاتوی سرد با یخ.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="وانیل لاته"><div class="visual">☕</div><div class="card-body"><div class="name">وانیل لاته</div><div class="desc">لاته با عطر وانیل.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="آیس وانیل لاته"><div class="visual">🧋</div><div class="card-body"><div class="name">آیس وانیل لاته</div><div class="desc">لاته وانیلی خنک.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+</div></section>
+<section class="group" data-category="hot"><div class="group-head"><h2>نوشیدنی‌های گرم</h2></div><div class="grid">
+<article class="card" data-name="هات چاکلت"><div class="visual">🍫</div><div class="card-body"><div class="name">هات چاکلت</div><div class="desc">شکلات داغ غلیظ با شیر.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="وایت هات چاکلت"><div class="visual">🥛</div><div class="card-body"><div class="name">وایت هات چاکلت</div><div class="desc">شکلات سفید و شیر گرم با بافت لطیف.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="پینک هات چاکلت"><div class="visual">🌸</div><div class="card-body"><div class="name">پینک هات چاکلت</div><div class="desc">نوشیدنی شکلاتی صورتی با شیر گرم.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+</div></section>
+<section class="group" data-category="shake"><div class="group-head"><h2>شیک</h2></div><div class="grid">
+<article class="card" data-name="شیک وانیل"><div class="visual">🥤</div><div class="card-body"><div class="name">شیک وانیل</div><div class="desc">شیک خنک با طعم وانیل.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="شیک شکلات"><div class="visual">🥤</div><div class="card-body"><div class="name">شیک شکلات</div><div class="desc">شیک خنک با طعم شکلات.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="شیک توت‌فرنگی"><div class="visual">🥤</div><div class="card-body"><div class="name">شیک توت‌فرنگی</div><div class="desc">شیک خنک با طعم توت‌فرنگی.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="شیک موز"><div class="visual">🥤</div><div class="card-body"><div class="name">شیک موز</div><div class="desc">شیک خنک با طعم موز.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="شیک کارامل"><div class="visual">🥤</div><div class="card-body"><div class="name">شیک کارامل</div><div class="desc">شیک خنک با طعم کارامل.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="شیک قهوه"><div class="visual">🥤</div><div class="card-body"><div class="name">شیک قهوه</div><div class="desc">شیک خنک با طعم قهوه.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="شیک اورئو"><div class="visual">🥤</div><div class="card-body"><div class="name">شیک اورئو</div><div class="desc">شیک خنک با طعم اورئو.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="شیک لوتوس"><div class="visual">🥤</div><div class="card-body"><div class="name">شیک لوتوس</div><div class="desc">شیک خنک با طعم لوتوس.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="شیک پسته"><div class="visual">🥤</div><div class="card-body"><div class="name">شیک پسته</div><div class="desc">شیک خنک با طعم پسته.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="شیک کره بادام‌زمینی"><div class="visual">🥤</div><div class="card-body"><div class="name">شیک کره بادام‌زمینی</div><div class="desc">شیک خنک با طعم کره بادام‌زمینی.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="شیک انبه"><div class="visual">🥤</div><div class="card-body"><div class="name">شیک انبه</div><div class="desc">شیک خنک با طعم انبه.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="شیک انار"><div class="visual">🥤</div><div class="card-body"><div class="name">شیک انار</div><div class="desc">شیک خنک با طعم انار.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+</div></section>
+<section class="group" data-category="juice"><div class="group-head"><h2>آبمیوه طبیعی</h2></div><div class="grid">
+<article class="card" data-name="آب پرتقال"><div class="visual">🍹</div><div class="card-body"><div class="name">آب پرتقال</div><div class="desc">تهیه‌شده با میوه تازه.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="آب انار"><div class="visual">🍹</div><div class="card-body"><div class="name">آب انار</div><div class="desc">تهیه‌شده با میوه تازه.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="آب هندوانه"><div class="visual">🍹</div><div class="card-body"><div class="name">آب هندوانه</div><div class="desc">تهیه‌شده با میوه تازه.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="آب طالبی"><div class="visual">🍹</div><div class="card-body"><div class="name">آب طالبی</div><div class="desc">تهیه‌شده با میوه تازه.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="آب آناناس"><div class="visual">🍹</div><div class="card-body"><div class="name">آب آناناس</div><div class="desc">تهیه‌شده با میوه تازه.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="آب سیب"><div class="visual">🍹</div><div class="card-body"><div class="name">آب سیب</div><div class="desc">تهیه‌شده با میوه تازه.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="آب هویج"><div class="visual">🍹</div><div class="card-body"><div class="name">آب هویج</div><div class="desc">تهیه‌شده با میوه تازه.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="هویج بستنی"><div class="visual">🍹</div><div class="card-body"><div class="name">هویج بستنی</div><div class="desc">تهیه‌شده با میوه تازه.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="آبمیوه فصل"><div class="visual">🍹</div><div class="card-body"><div class="name">آبمیوه فصل</div><div class="desc">تهیه‌شده با میوه تازه.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+</div></section>
+<section class="group" data-category="dessert"><div class="group-head"><h2>دسر و خوراکی</h2></div><div class="grid">
+<article class="card" data-name="تیرامیسو"><div class="visual">🍰</div><div class="card-body"><div class="name">تیرامیسو</div><div class="desc">دسر لایه‌ای با عطر قهوه.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="وافل"><div class="visual">🧇</div><div class="card-body"><div class="name">وافل</div><div class="desc">وافل تازه و خوش‌عطر.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="کیک خیس شکلاتی"><div class="visual">🍫</div><div class="card-body"><div class="name">کیک خیس شکلاتی</div><div class="desc">کیک نرم با طعم شکلات.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="کوکی"><div class="visual">🍪</div><div class="card-body"><div class="name">کوکی</div><div class="desc">کوکی تازه و خوشمزه.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="چیزکیک"><div class="visual">🍰</div><div class="card-body"><div class="name">چیزکیک</div><div class="desc">چیزکیک لطیف و خامه‌ای.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+<article class="card" data-name="سیب‌زمینی سوخاری"><div class="visual">🍟</div><div class="card-body"><div class="name">سیب‌زمینی سوخاری</div><div class="desc">سیب‌زمینی ترد و طلایی.</div><div class="bottom"><span class="price">قیمت: به‌زودی</span></div></div></article>
+</div></section>
+</div><div class="empty" id="empty">موردی پیدا نشد.</div>
+<footer class="foot">MOCHA CAFE · به امید دیدار دوباره</footer>
+</main>
+<script>
+const search=document.getElementById('search'),groups=[...document.querySelectorAll('.group')],buttons=[...document.querySelectorAll('.nav button')],empty=document.getElementById('empty');let active='all';
+function update(){const q=search.value.trim().toLocaleLowerCase('fa');let total=0;groups.forEach(g=>{const categoryOK=active==='all'||g.dataset.category===active;let count=0;g.querySelectorAll('.card').forEach(c=>{const ok=c.dataset.name.toLocaleLowerCase('fa').includes(q);c.style.display=ok?'':'none';if(ok)count++});const show=categoryOK&&count>0;g.style.display=show?'':'none';if(show)total+=count});empty.style.display=total?'none':'block'}
+buttons.forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;buttons.forEach(x=>x.classList.toggle('active',x===b));update()}));search.addEventListener('input',update);
+</script>
+</body></html>
